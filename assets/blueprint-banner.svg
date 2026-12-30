@@ -1,64 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Daniel Vivek — Engineering Blueprint</title>
-  <desc id="desc">A dark graphite technical drafting sheet with the name Daniel Vivek and precise geometric construction drawings.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Daniel Vivek — Animated Engineering Blueprint</title>
+  <desc id="desc">A dark navy architectural blueprint with animated grid lines, rotating geometric drafting details, and DANIEL VIVEK typing in the exact center.</desc>
   <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f" />
+      <stop offset=".52" stop-color="#0a1424" />
+      <stop offset="1" stop-color="#080f1b" />
+    </linearGradient>
+    <radialGradient id="center-glow">
+      <stop offset="0" stop-color="#1c5a86" stop-opacity=".24" />
+      <stop offset="1" stop-color="#0a1424" stop-opacity="0" />
+    </radialGradient>
     <pattern id="minor-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#AEB6BE" stroke-opacity=".055" stroke-width=".7"/>
+      <path d="M24 0H0V24" fill="none" stroke="#75bfff" stroke-opacity=".075" stroke-width=".65" />
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="24 24" dur="24s" repeatCount="indefinite" />
     </pattern>
     <pattern id="major-grid" width="120" height="120" patternUnits="userSpaceOnUse">
-      <path d="M120 0H0V120" fill="none" stroke="#AEB6BE" stroke-opacity=".09" stroke-width=".8"/>
+      <path d="M120 0H0V120" fill="none" stroke="#75bfff" stroke-opacity=".105" stroke-width=".85" />
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="120 120" dur="120s" repeatCount="indefinite" />
     </pattern>
+    <clipPath id="name-reveal">
+      <rect x="340" y="130" width="0" height="96">
+        <animate attributeName="width" calcMode="discrete" dur="8s" repeatCount="indefinite"
+          values="0;43;86;129;172;215;258;301;344;387;430;473;516;516;0"
+          keyTimes="0;.025;.05;.075;.10;.125;.15;.175;.20;.225;.25;.275;.30;.78;.781;1" />
+      </rect>
+    </clipPath>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
   </defs>
 
-  <rect width="1200" height="360" fill="#111418"/>
-  <rect width="1200" height="360" fill="url(#minor-grid)"/>
-  <rect width="1200" height="360" fill="url(#major-grid)"/>
+  <rect width="1200" height="440" fill="url(#background)" />
+  <rect width="1200" height="440" fill="url(#center-glow)" />
+  <rect width="1200" height="440" fill="url(#minor-grid)" />
+  <rect width="1200" height="440" fill="url(#major-grid)" />
 
-  <g fill="none" stroke="#8995A3" stroke-width="1">
-    <path d="M42 28h28M42 28v28M1158 28h-28M1158 28v28M42 332h28M42 332v-28M1158 332h-28M1158 332v-28" opacity=".6"/>
-    <path d="M42 286H1158" opacity=".34"/>
-    <path d="M42 282v8M1158 282v8M1010 35v250" opacity=".34"/>
-    <path d="M700 48L1009 48M700 44v8M1009 44v8" opacity=".55"/>
-    <path d="M660 72L906 72L1085 180L906 288L660 288" stroke-dasharray="3 7" opacity=".38"/>
-    <path d="M744 180H1112M930 70V290" stroke-dasharray="2 6" opacity=".34"/>
-    <circle cx="930" cy="180" r="103" opacity=".66"/>
-    <circle cx="930" cy="180" r="82" stroke-dasharray="1 5" opacity=".55"/>
-    <circle cx="930" cy="180" r="46" opacity=".56"/>
-    <path d="M930 66L1015 180L930 294L845 180Z" opacity=".78"/>
-    <path d="M845 180L930 130L1015 180L930 230Z" opacity=".56"/>
-    <path d="M845 180H801M1015 180H1059M930 66V44M930 294V316" opacity=".7"/>
-    <path d="M813 169v22M1047 169v22M919 55h22M919 305h22" opacity=".72"/>
-    <path d="M831 128l-8-8M1029 128l8-8M831 232l-8 8M1029 232l8 8" opacity=".64"/>
-    <path d="M711 91l-20 20v38l20 20M711 189l-20 20v38l20 20" opacity=".58"/>
-    <path d="M706 111h38M706 249h38M1091 108l21 21v102l-21 21" opacity=".62"/>
-    <path d="M1080 115h24M1080 245h24" opacity=".56"/>
-    <path d="M115 312h14M151 312h14M187 312h14M223 312h14M259 312h14M295 312h14M331 312h14M367 312h14M403 312h14M439 312h14M475 312h14M511 312h14M547 312h14M583 312h14" opacity=".5"/>
+  <g fill="none" stroke="#6ebdff" stroke-width="1">
+    <path d="M32 30h34M32 30v34M1168 30h-34M1168 30v34M32 410h34M32 410v-34M1168 410h-34M1168 410v-34" opacity=".62" />
+    <path d="M64 92H1136M64 348H1136" stroke-dasharray="2 8" opacity=".32" />
+    <path d="M600 58V382M180 220H1020" stroke-dasharray="3 9" opacity=".36" />
+    <path d="M136 220H430M770 220H1064" opacity=".42">
+      <animate attributeName="stroke-dashoffset" from="0" to="-44" dur="5s" repeatCount="indefinite" />
+    </path>
+    <path d="M274 128L382 128L430 176M926 128L818 128L770 176M274 312L382 312L430 264M926 312L818 312L770 264" stroke-dasharray="4 6" opacity=".42" />
+    <path d="M128 198v44M116 220h24M1072 198v44M1060 220h24M600 70v18M591 79h18M600 352v18M591 361h18" opacity=".66" />
+    <path d="M405 111H795M405 105v12M795 105v12" opacity=".36" />
+    <path d="M398 329H802M398 323v12M802 323v12" opacity=".36" />
+    <circle cx="600" cy="220" r="156" stroke-dasharray="2 10" opacity=".42">
+      <animateTransform attributeName="transform" type="rotate" from="0 600 220" to="360 600 220" dur="72s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="600" cy="220" r="132" opacity=".42" />
+    <circle cx="600" cy="220" r="108" stroke-dasharray="1 7" opacity=".50" />
+    <path d="M600 64L716 220L600 376L484 220Z" opacity=".52">
+      <animateTransform attributeName="transform" type="rotate" from="0 600 220" to="-360 600 220" dur="96s" repeatCount="indefinite" />
+    </path>
+    <path d="M600 96L692 220L600 344L508 220Z" stroke-dasharray="3 7" opacity=".38" />
+    <circle cx="600" cy="220" r="176" stroke="#9bd6ff" stroke-width="1.5" opacity=".18" filter="url(#soft-glow)">
+      <animate attributeName="r" values="170;178;170" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values=".12;.30;.12" dur="6s" repeatCount="indefinite" />
+    </circle>
   </g>
 
-  <g fill="#8995A3" font-family="monospace" font-size="9" letter-spacing="1.2">
-    <text x="58" y="52">DV / 01</text>
-    <text x="1142" y="52" text-anchor="end">PLATE 001</text>
-    <text x="58" y="304">FIG. 01 — PERSONAL ENGINEERING NOTES</text>
-    <text x="58" y="328">SCALE 1:100 · REV 01</text>
-    <text x="700" y="40">CONSTRUCTION / A—A</text>
-    <text x="930" y="54" text-anchor="middle">DATUM 00</text>
-    <text x="930" y="326" text-anchor="middle">AXIS / 01</text>
-    <text x="1117" y="184">R 46</text>
-    <text x="765" y="177" text-anchor="end">1:100</text>
-    <text x="1094" y="96">SECTION A</text>
-    <text x="1094" y="270">SECTION B</text>
+  <g fill="#85caff" font-family="monospace" font-size="9" letter-spacing="1.8" opacity=".78">
+    <text x="56" y="58">DV / 01</text>
+    <text x="1144" y="58" text-anchor="end">ENGINEERING PLATE · 001</text>
+    <text x="56" y="390">DATUM 00 / PERSONAL PORTFOLIO</text>
+    <text x="1144" y="390" text-anchor="end">SCALE 1:100 · REV 01</text>
+    <text x="600" y="74" text-anchor="middle">AXIS / 01</text>
+    <text x="600" y="373" text-anchor="middle">SECTION A—A</text>
+    <text x="426" y="102" text-anchor="end">X + 00.00</text>
+    <text x="774" y="102">Y + 00.00</text>
   </g>
 
-  <g fill="#EAE7DF">
-    <text x="94" y="112" font-family="monospace" font-size="10" letter-spacing="3">BCA STUDENT  /  FRONTEND DEVELOPER</text>
-    <text x="90" y="194" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="400" letter-spacing="1.1">DANIEL VIVEK</text>
-    <text x="96" y="226" font-family="monospace" font-size="10" letter-spacing="2.5" fill="#A8ADB4">DESIGNING · BUILDING · LEARNING</text>
+  <g fill="#eef7ff" text-anchor="middle">
+    <text x="600" y="155" font-family="monospace" font-size="10" letter-spacing="4" fill="#9acdf5">BCA STUDENT / FRONTEND DEVELOPER</text>
+    <text x="600" y="226" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="400" letter-spacing="2" textLength="516" lengthAdjust="spacingAndGlyphs" clip-path="url(#name-reveal)" filter="url(#soft-glow)">DANIEL VIVEK</text>
+    <text x="600" y="226" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="400" letter-spacing="2" textLength="516" lengthAdjust="spacingAndGlyphs" clip-path="url(#name-reveal)" opacity=".92">DANIEL VIVEK</text>
+    <text x="600" y="278" font-family="monospace" font-size="10" letter-spacing="4" fill="#a9c5dd">DESIGNING · BUILDING · LEARNING</text>
   </g>
 
-  <g fill="none" stroke="#EAE7DF" stroke-width=".8">
-    <path d="M96 244h168" opacity=".55"/>
-    <path d="M96 240v8M264 240v8" opacity=".55"/>
-    <path d="M75 179h24M87 167v24" opacity=".45"/>
-    <path d="M1010 72l8-8M1010 72h12M850 274l-8 8M850 274h-12" opacity=".65"/>
+  <g stroke="#eef7ff" stroke-width="2" filter="url(#soft-glow)">
+    <path d="M0 -10V10" transform="translate(340 208)" opacity="0">
+      <animateTransform attributeName="transform" type="translate" from="340 208" to="860 208" dur="2.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.02;.29;.30;1" dur="8s" repeatCount="indefinite" />
+    </path>
   </g>
 </svg>
