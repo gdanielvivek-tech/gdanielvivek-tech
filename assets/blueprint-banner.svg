@@ -83,8 +83,8 @@
 
   <g stroke="#eef7ff" stroke-width="2" filter="url(#soft-glow)">
     <path d="M0 -10V10" transform="translate(340 208)" opacity="0">
-      <animateTransform attributeName="transform" type="translate" values="340 208;860 208;860 208;340 208;340 208" keyTimes="0;.30;.78;.781;1" dur="8s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0;1;0;1;0;1;1;0;0" keyTimes="0;.02;.04;.06;.08;.10;.29;.30;1" dur="8s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="340 208;860 208;860 208" keyTimes="0;.30;1" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0" keyTimes="0;.0556;.1111;.1667;.2222;.2778;.3333;.3889;.4444;.5;.5556;.6111;.6667;.7222;.7778;.8333;.8889;.9444;1" dur="8s" repeatCount="indefinite" />
     </path>
   </g>
 </svg>
