@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/blueprint-banner.svg" alt="Animated engineering blueprint hero with DANIEL VIVEK centered over a technical grid" width="100%" />
+  <img src="assets/blueprint-banner.svg" alt="Blue wave banner with DANIEL VIVEK centered in white" width="100%" />
 </p>
 
 <p align="center">
