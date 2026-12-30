@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Daniel Vivek — Engineering Blueprint</title>
+  <desc id="desc">A dark graphite technical drafting sheet with the name Daniel Vivek and precise geometric construction drawings.</desc>
+  <defs>
+    <pattern id="minor-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#AEB6BE" stroke-opacity=".055" stroke-width=".7"/>
+    </pattern>
+    <pattern id="major-grid" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M120 0H0V120" fill="none" stroke="#AEB6BE" stroke-opacity=".09" stroke-width=".8"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" fill="#111418"/>
+  <rect width="1200" height="360" fill="url(#minor-grid)"/>
+  <rect width="1200" height="360" fill="url(#major-grid)"/>
+
+  <g fill="none" stroke="#8995A3" stroke-width="1">
+    <path d="M42 28h28M42 28v28M1158 28h-28M1158 28v28M42 332h28M42 332v-28M1158 332h-28M1158 332v-28" opacity=".6"/>
+    <path d="M42 286H1158" opacity=".34"/>
+    <path d="M42 282v8M1158 282v8M1010 35v250" opacity=".34"/>
+    <path d="M700 48L1009 48M700 44v8M1009 44v8" opacity=".55"/>
+    <path d="M660 72L906 72L1085 180L906 288L660 288" stroke-dasharray="3 7" opacity=".38"/>
+    <path d="M744 180H1112M930 70V290" stroke-dasharray="2 6" opacity=".34"/>
+    <circle cx="930" cy="180" r="103" opacity=".66"/>
+    <circle cx="930" cy="180" r="82" stroke-dasharray="1 5" opacity=".55"/>
+    <circle cx="930" cy="180" r="46" opacity=".56"/>
+    <path d="M930 66L1015 180L930 294L845 180Z" opacity=".78"/>
+    <path d="M845 180L930 130L1015 180L930 230Z" opacity=".56"/>
+    <path d="M845 180H801M1015 180H1059M930 66V44M930 294V316" opacity=".7"/>
+    <path d="M813 169v22M1047 169v22M919 55h22M919 305h22" opacity=".72"/>
+    <path d="M831 128l-8-8M1029 128l8-8M831 232l-8 8M1029 232l8 8" opacity=".64"/>
+    <path d="M711 91l-20 20v38l20 20M711 189l-20 20v38l20 20" opacity=".58"/>
+    <path d="M706 111h38M706 249h38M1091 108l21 21v102l-21 21" opacity=".62"/>
+    <path d="M1080 115h24M1080 245h24" opacity=".56"/>
+    <path d="M115 312h14M151 312h14M187 312h14M223 312h14M259 312h14M295 312h14M331 312h14M367 312h14M403 312h14M439 312h14M475 312h14M511 312h14M547 312h14M583 312h14" opacity=".5"/>
+  </g>
+
+  <g fill="#8995A3" font-family="monospace" font-size="9" letter-spacing="1.2">
+    <text x="58" y="52">DV / 01</text>
+    <text x="1142" y="52" text-anchor="end">PLATE 001</text>
+    <text x="58" y="304">FIG. 01 — PERSONAL ENGINEERING NOTES</text>
+    <text x="58" y="328">SCALE 1:100 · REV 01</text>
+    <text x="700" y="40">CONSTRUCTION / A—A</text>
+    <text x="930" y="54" text-anchor="middle">DATUM 00</text>
+    <text x="930" y="326" text-anchor="middle">AXIS / 01</text>
+    <text x="1117" y="184">R 46</text>
+    <text x="765" y="177" text-anchor="end">1:100</text>
+    <text x="1094" y="96">SECTION A</text>
+    <text x="1094" y="270">SECTION B</text>
+  </g>
+
+  <g fill="#EAE7DF">
+    <text x="94" y="112" font-family="monospace" font-size="10" letter-spacing="3">BCA STUDENT  /  FRONTEND DEVELOPER</text>
+    <text x="90" y="194" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="400" letter-spacing="1.1">DANIEL VIVEK</text>
+    <text x="96" y="226" font-family="monospace" font-size="10" letter-spacing="2.5" fill="#A8ADB4">DESIGNING · BUILDING · LEARNING</text>
+  </g>
+
+  <g fill="none" stroke="#EAE7DF" stroke-width=".8">
+    <path d="M96 244h168" opacity=".55"/>
+    <path d="M96 240v8M264 240v8" opacity=".55"/>
+    <path d="M75 179h24M87 167v24" opacity=".45"/>
+    <path d="M1010 72l8-8M1010 72h12M850 274l-8 8M850 274h-12" opacity=".65"/>
+  </g>
+</svg>
