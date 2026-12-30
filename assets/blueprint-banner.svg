@@ -23,7 +23,7 @@
       <rect x="340" y="130" width="0" height="96">
         <animate attributeName="width" calcMode="discrete" dur="8s" repeatCount="indefinite"
           values="0;43;86;129;172;215;258;301;344;387;430;473;516;0"
-          keyTimes="0;.025;.05;.075;.10;.125;.15;.175;.20;.225;.25;.275;.30;.781;1" />
+          keyTimes="0;.025;.05;.075;.10;.125;.15;.175;.20;.225;.25;.275;.30;1" />
       </rect>
     </clipPath>
     <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
@@ -75,7 +75,6 @@
   </g>
 
   <g fill="#eef7ff" text-anchor="middle">
-    <text x="600" y="155" font-family="monospace" font-size="10" letter-spacing="4" fill="#9acdf5">BCA STUDENT / FRONTEND DEVELOPER</text>
     <text x="600" y="226" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="400" letter-spacing="2" textLength="516" lengthAdjust="spacingAndGlyphs" clip-path="url(#name-reveal)" filter="url(#soft-glow)">DANIEL VIVEK</text>
     <text x="600" y="226" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="400" letter-spacing="2" textLength="516" lengthAdjust="spacingAndGlyphs" clip-path="url(#name-reveal)" opacity=".92">DANIEL VIVEK</text>
     <text x="600" y="264" font-family="monospace" font-size="10" letter-spacing="4" fill="#9acdf5">BCA STUDENT / FRONTEND DEVELOPER</text>
